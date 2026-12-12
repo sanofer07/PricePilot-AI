@@ -81,3 +81,31 @@ Backend: `cd backend && uvicorn app.main:app --reload` → http://localhost:8000
 Frontend: `cd frontend && npm run dev` → http://localhost:3000
 Full stack via Docker: `docker compose up --build`
 # PricePilot-AI-
+
+
+
+## 📸 Project Screenshots
+
+### 1. Main Dashboard
+![PricePilot AI Dashboard](PricePilot_AI_best_screenshots/01-PricePilot-Landing-Dashboard.png)
+
+### 2. Pricing Analytics
+![Pricing Analytics](PricePilot_AI_best_screenshots/02-Pricing-Analytics-Dashboard.png)
+
+### 3. Demand Forecasting
+![Demand Forecasting](PricePilot_AI_best_screenshots/03-Demand-Forecasting.png)
+
+### 4. Forecasting & Profitability
+![Forecast and Profitability](PricePilot_AI_best_screenshots/04-Forecast-and-Profitability-Analytics.png)
+
+### 5. Competitor Benchmarking
+![Competitor Benchmarking](PricePilot_AI_best_screenshots/05-Competitor-Benchmarking.png)
+
+### 6. AI Pricing Assistant
+![AI Pricing Assistant](PricePilot_AI_best_screenshots/06-AI-Pricing-Assistant.png)
+
+### 7. System Architecture
+![System Architecture](PricePilot_AI_best_screenshots/07-System-Architecture.jpg)
+
+### 8. PDF Report Preview
+![PDF Report](PricePilot_AI_best_screenshots/08-PDF-Report-Preview.png)
